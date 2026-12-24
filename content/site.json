@@ -1,0 +1,116 @@
+{
+  "name": "SEVENEDUC",
+  "tagline": "Éduquer. Élever. Équiper.",
+  "founder": {
+    "name": "Raymond Immata",
+    "photo": "/assets/raymond-immata.webp",
+    "activityPhoto": "/assets/atelier-raymond.webp",
+    "bio": "Fort de plus de dix ans d’expérience auprès des enfants, j’ai créé SEVENEDUC pour aider les parents à les préparer à la vie, au-delà des apprentissages scolaires. Mon ambition est de rendre l’éducation émotionnelle accessible, concrète et respectueuse du rythme de chaque enfant.",
+    "activityPhotoIsAI": true
+  },
+  "tracks": [
+    {
+      "name": "Junior",
+      "age": "6–10 ans",
+      "heading": "Comprendre ses émotions",
+      "description": "Reconnaître ce que l’on ressent, apprendre à l’exprimer et développer la confiance en soi.",
+      "color": "green",
+      "freeOfferPlanned": false
+    },
+    {
+      "name": "Teens",
+      "age": "11–14 ans",
+      "heading": "Apprendre à être soi",
+      "description": "Construire son identité, s’affirmer avec respect et faire des choix responsables.",
+      "color": "gold",
+      "freeOfferPlanned": true
+    },
+    {
+      "name": "Next",
+      "age": "15–17 ans",
+      "heading": "Se préparer à la vie",
+      "description": "Développer son autonomie, identifier ses forces et construire progressivement son avenir.",
+      "color": "blue",
+      "freeOfferPlanned": true
+    }
+  ],
+  "courses": [
+    {
+      "slug": "7-jours-emotions",
+      "title": "7 jours pour aider mon enfant à mieux vivre ses émotions",
+      "summary": "Un premier pas pour apprendre à reconnaître, nommer et accueillir les émotions, en famille.",
+      "audience": "Parents d’enfants de 6 à 10 ans",
+      "track": "Junior",
+      "priceLabel": "Gratuit",
+      "duration": "7 jours",
+      "rhythm": "15 à 30 minutes par jour",
+      "published": true,
+      "featured": true,
+      "ctaLabel": "Accéder à la formation gratuite",
+      "brevoUrl": "https://e900a22b.sibforms.com/serve/MUIFAOhOyHpQ1Mo5oaCWhgUfEzclEmB-ar1K1Dw01be5c6-SYsMOlxd4FCjialvJf-3m1Nq5PhzIAs4ZlroK3Y8KFrGSFGlGmwDuDI_i8IlS-WIfzgVtB4Y5v3ewS5rd8KLGIi-B99Kgqve5Co5o8BNbOdiLaSyG0Oy3H8Bvd9UBzEJ5z03r-9tLcG1IG8FmD9jMLDSGKxxPLj9JoQ==",
+      "cover": "/assets/cahier.webp",
+      "secondaryCover": "/assets/guide.webp",
+      "description": "Votre enfant a parfois du mal à expliquer ce qu’il ressent ? Ce parcours vous propose des activités courtes et des repères simples pour l’accompagner dans la découverte de ses émotions.",
+      "resources": [
+        {
+          "title": "Cahier d’activités enfant",
+          "description": "Des dessins, jeux et petits exercices, à son rythme.",
+          "image": "/assets/cahier.webp"
+        },
+        {
+          "title": "Mini-guide parents",
+          "description": "Des pistes concrètes pour écouter, nommer et poser des limites avec respect.",
+          "image": "/assets/guide.webp"
+        },
+        {
+          "title": "Sept mini-vidéos",
+          "description": "Un thème par jour pour accompagner les activités du cahier.",
+          "image": "/assets/ecoute.webp"
+        }
+      ],
+      "days": [
+        {
+          "title": "Je découvre mes émotions",
+          "description": "Reconnaître la joie, la tristesse, la colère et la peur."
+        },
+        {
+          "title": "Mon corps me parle",
+          "description": "Repérer les signaux physiques qui accompagnent les émotions."
+        },
+        {
+          "title": "Des mots pour mes émotions",
+          "description": "Apprendre à exprimer ce que je ressens."
+        },
+        {
+          "title": "Quand la colère arrive",
+          "description": "Faire une pause et choisir une réaction qui ne fait pas de mal."
+        },
+        {
+          "title": "Faire face à la déception",
+          "description": "Accepter une difficulté et chercher d’autres possibilités."
+        },
+        {
+          "title": "Comprendre les autres",
+          "description": "Écouter et apprendre à envisager un autre point de vue."
+        },
+        {
+          "title": "Ce que j’ai appris",
+          "description": "Faire le bilan et choisir une compétence à continuer de pratiquer."
+        }
+      ],
+      "programHeading": "Sept petites étapes pour découvrir les émotions.",
+      "programIntro": "Un temps partagé, sans note ni obligation de se confier.",
+      "resourceHeading": "Pour apprendre ensemble.",
+      "resourceIntro": "Un support pour votre enfant et des repères pour vous, parent.",
+      "homeHighlights": [
+        "Un cahier d’activités pour votre enfant",
+        "Un mini-guide pour vous, parent",
+        "Sept thèmes à découvrir, 15 à 30 minutes par jour"
+      ],
+      "closingHeading": "Être présent compte plus que tout réussir.",
+      "closingText": "Votre rôle est d’accompagner votre enfant, de l’écouter et de l’encourager à essayer. Le but n’est pas d’obtenir la bonne réponse, mais de découvrir des manières de vivre ses émotions.",
+      "heroPack": "/assets/coffret-7-jours.webp",
+      "heroPackAlt": "Coffret numérique gratuit SEVENEDUC : cahier d’activités, mini-guide pour les parents et sept vidéos, pour les enfants de 6 à 10 ans."
+    }
+  ]
+}
