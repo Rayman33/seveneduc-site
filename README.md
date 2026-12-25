@@ -5,6 +5,7 @@ Le catalogue est la propriété `courses` de `content/site.json`. Dupliquez une 
 Pour une formation gratuite, indiquez `priceLabel: "Gratuit"` : les boutons préciseront automatiquement « Découvrir la formation gratuite » et « Accéder à la formation gratuite ». Pour un parcours payant, indiquez son tarif réel et son libellé d’inscription (`ctaLabel`). L’option `freeOfferPlanned` d’une gamme affiche « Formation gratuite en préparation » lorsqu’une offre gratuite est prévue mais pas encore publiée.
 ## Modifier le fondateur
 Dans le même fichier, renseignez founder.name, bio, photo et activityPhoto. Les photos doivent être fournies et approuvées par le fondateur. Placez-les dans assets/ puis renseignez /assets/nom.webp.
+-
 ## Avant ouverture des inscriptions
 - Renseigner les liens Brevo réels, vérifier le parcours depuis un navigateur déconnecté et sur mobile, confirmer la redirection Chariow.
 - Valider les contenus, la photo, la présentation et le logo ; aucun témoignage inventé.
